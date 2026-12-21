@@ -3,6 +3,6 @@
 
 #include "main.h"
 
-void UART_SendTemperature(float temperature);
+void UART_SendADCValue(uint32_t adc_value);
 
 #endif
